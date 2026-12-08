@@ -7,8 +7,7 @@ name=Calculadora Lat/Lon
 qgisMinimumVersion=3.0
 description=Convierte coordenadas de grados, minutos y segundos a grados decimales y viceversa.
 version=0.1
-author=Daniel Sierra
-email=desierrar@unah.hn
+author=Daniel
 
 about=Calculadora de latitud y longitud. Convierte coordenadas entre grados, minutos y segundos y grados decimales.
 

@@ -6,8 +6,7 @@
  Convierte coordenadas entre grados, minutos y segundos y grados decimales.
                              -------------------
         begin                : 2026-12-07
-        copyright            : (C) 2026 by Daniel Sierra
-        email                : desierrar@unah.hn
+        copyright            : (C) 2026 by Daniel
  ***************************************************************************/
 """
 

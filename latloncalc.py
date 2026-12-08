@@ -7,8 +7,7 @@
                               -------------------
         begin                : 2026-12-07
         git sha              : $Format:%H$
-        copyright            : (C) 2026 by Daniel Sierra
-        email                : desierrar@unah.hn
+        copyright            : (C) 2026 by Daniel
  ***************************************************************************/
 """
 import os.path
