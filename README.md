@@ -17,4 +17,4 @@ Plugin para QGIS que convierte coordenadas de **grados, minutos y segundos** a *
 
 ## Autor
 
-Daniel Sierra — desierrar@unah.hn
+Daniel
